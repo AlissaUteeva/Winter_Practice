@@ -4,7 +4,7 @@
 GA4 Lab
 
 **Ресурс**  
-Google Analytics
+Winter Post
 
 **Тип потока**  
 Web
